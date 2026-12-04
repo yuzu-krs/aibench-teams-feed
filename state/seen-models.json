@@ -1091,6 +1091,12 @@
       "providerId": "anthropic",
       "modelId": "claude-mythos-5.2",
       "firstSeenAt": "2026-11-09T19:18:02.643Z"
+    },
+    {
+      "key": "qwen:qwen4-35b-a3b",
+      "providerId": "qwen",
+      "modelId": "qwen4-35b-a3b",
+      "firstSeenAt": "2026-12-04T02:25:16.722Z"
     }
   ]
 }
