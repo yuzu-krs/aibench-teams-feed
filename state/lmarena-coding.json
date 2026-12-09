@@ -1,21 +1,21 @@
 {
-  "savedAt": "2026-12-08T21:17:44.364Z",
+  "savedAt": "2026-12-09T21:19:32.171Z",
   "entries": [
-    {
-      "entityKey": "Claude Opus 5.5 (Max)",
-      "name": "Claude Opus 5.5 (Max)",
-      "organization": "anthropic",
-      "rank": 1,
-      "score": 1818,
-      "scoreDisplay": "1818"
-    },
     {
       "entityKey": "Claude Fable 5.2 (xHigh)",
       "name": "Claude Fable 5.2 (xHigh)",
       "organization": "anthropic",
+      "rank": 1,
+      "score": 1817,
+      "scoreDisplay": "1817"
+    },
+    {
+      "entityKey": "Claude Opus 5.5 (Max)",
+      "name": "Claude Opus 5.5 (Max)",
+      "organization": "anthropic",
       "rank": 2,
-      "score": 1818,
-      "scoreDisplay": "1818"
+      "score": 1817,
+      "scoreDisplay": "1817"
     },
     {
       "entityKey": "Claude Sonnet 5.5 (xHigh)",
@@ -30,56 +30,56 @@
       "name": "GPT-6.2 Astra (Max)",
       "organization": "openai",
       "rank": 4,
-      "score": 1771,
-      "scoreDisplay": "1771"
+      "score": 1769,
+      "scoreDisplay": "1769"
     },
     {
       "entityKey": "GPT-6 Astra (Max)",
       "name": "GPT-6 Astra (Max)",
       "organization": "openai",
       "rank": 5,
-      "score": 1763,
-      "scoreDisplay": "1763"
+      "score": 1764,
+      "scoreDisplay": "1764"
     },
     {
-      "entityKey": "Gemini 4 Carbon (High)",
-      "name": "Gemini 4 Carbon (High)",
+      "entityKey": "Gemini 4 Neon (xHigh)",
+      "name": "Gemini 4 Neon (xHigh)",
       "organization": "google",
       "rank": 6,
       "score": 1759,
       "scoreDisplay": "1759"
     },
     {
-      "entityKey": "Gemini 4 Neon (xHigh)",
-      "name": "Gemini 4 Neon (xHigh)",
+      "entityKey": "Gemini 4 Carbon (High)",
+      "name": "Gemini 4 Carbon (High)",
       "organization": "google",
       "rank": 7,
-      "score": 1759,
-      "scoreDisplay": "1759"
+      "score": 1758,
+      "scoreDisplay": "1758"
     },
     {
       "entityKey": "GPT-6.2 Sol (Max)",
       "name": "GPT-6.2 Sol (Max)",
       "organization": "openai",
       "rank": 8,
-      "score": 1752,
-      "scoreDisplay": "1752"
-    },
-    {
-      "entityKey": "Qwen4-Max (xHigh)",
-      "name": "Qwen4-Max (xHigh)",
-      "organization": "alibaba",
-      "rank": 9,
-      "score": 1749,
-      "scoreDisplay": "1749"
+      "score": 1753,
+      "scoreDisplay": "1753"
     },
     {
       "entityKey": "GPT-6.1 Sol (Max)",
       "name": "GPT-6.1 Sol (Max)",
       "organization": "openai",
-      "rank": 10,
+      "rank": 9,
       "score": 1747,
       "scoreDisplay": "1747"
+    },
+    {
+      "entityKey": "Qwen4-Max (xHigh)",
+      "name": "Qwen4-Max (xHigh)",
+      "organization": "alibaba",
+      "rank": 10,
+      "score": 1744,
+      "scoreDisplay": "1744"
     }
   ]
 }
