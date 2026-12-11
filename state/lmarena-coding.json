@@ -1,53 +1,53 @@
 {
-  "savedAt": "2026-12-10T21:19:55.511Z",
+  "savedAt": "2026-12-11T21:19:33.883Z",
   "entries": [
     {
-      "entityKey": "Claude Fable 5.2 (xHigh)",
-      "name": "Claude Fable 5.2 (xHigh)",
+      "entityKey": "Claude Opus 5.5 (Max)",
+      "name": "Claude Opus 5.5 (Max)",
       "organization": "anthropic",
       "rank": 1,
       "score": 1817,
       "scoreDisplay": "1817"
     },
     {
-      "entityKey": "Claude Opus 5.5 (Max)",
-      "name": "Claude Opus 5.5 (Max)",
+      "entityKey": "Claude Fable 5.2 (xHigh)",
+      "name": "Claude Fable 5.2 (xHigh)",
       "organization": "anthropic",
       "rank": 2,
-      "score": 1817,
-      "scoreDisplay": "1817"
-    },
-    {
-      "entityKey": "Claude Sonnet 5.5 (xHigh)",
-      "name": "Claude Sonnet 5.5 (xHigh)",
-      "organization": "anthropic",
-      "rank": 3,
-      "score": 1772,
-      "scoreDisplay": "1772"
+      "score": 1815,
+      "scoreDisplay": "1815"
     },
     {
       "entityKey": "GPT-6.2 Astra (Max)",
       "name": "GPT-6.2 Astra (Max)",
       "organization": "openai",
+      "rank": 3,
+      "score": 1772,
+      "scoreDisplay": "1772"
+    },
+    {
+      "entityKey": "Claude Sonnet 5.5 (xHigh)",
+      "name": "Claude Sonnet 5.5 (xHigh)",
+      "organization": "anthropic",
       "rank": 4,
-      "score": 1769,
-      "scoreDisplay": "1769"
+      "score": 1772,
+      "scoreDisplay": "1772"
     },
     {
       "entityKey": "GPT-6 Astra (Max)",
       "name": "GPT-6 Astra (Max)",
       "organization": "openai",
       "rank": 5,
-      "score": 1764,
-      "scoreDisplay": "1764"
+      "score": 1765,
+      "scoreDisplay": "1765"
     },
     {
       "entityKey": "Gemini 4 Neon (xHigh)",
       "name": "Gemini 4 Neon (xHigh)",
       "organization": "google",
       "rank": 6,
-      "score": 1759,
-      "scoreDisplay": "1759"
+      "score": 1761,
+      "scoreDisplay": "1761"
     },
     {
       "entityKey": "Gemini 4 Carbon (High)",
@@ -70,16 +70,16 @@
       "name": "GPT-6.1 Sol (Max)",
       "organization": "openai",
       "rank": 9,
-      "score": 1747,
-      "scoreDisplay": "1747"
+      "score": 1748,
+      "scoreDisplay": "1748"
     },
     {
-      "entityKey": "Qwen4-Max (xHigh)",
-      "name": "Qwen4-Max (xHigh)",
-      "organization": "alibaba",
+      "entityKey": "Claude Fable 5.1 (Max)",
+      "name": "Claude Fable 5.1 (Max)",
+      "organization": "anthropic",
       "rank": 10,
-      "score": 1744,
-      "scoreDisplay": "1744"
+      "score": 1742,
+      "scoreDisplay": "1742"
     }
   ]
 }
