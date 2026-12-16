@@ -1,13 +1,13 @@
 {
-  "savedAt": "2026-12-15T21:20:21.938Z",
+  "savedAt": "2026-12-16T21:18:03.250Z",
   "entries": [
     {
       "entityKey": "GPT-6.3 Astra (Max)",
       "name": "GPT-6.3 Astra (Max)",
       "organization": "openai",
       "rank": 1,
-      "score": 1951,
-      "scoreDisplay": "1951"
+      "score": 1949,
+      "scoreDisplay": "1949"
     },
     {
       "entityKey": "Claude Opus 5.5 (Max)",
@@ -30,8 +30,8 @@
       "name": "GPT-6.2 Astra (Max)",
       "organization": "openai",
       "rank": 4,
-      "score": 1774,
-      "scoreDisplay": "1774"
+      "score": 1776,
+      "scoreDisplay": "1776"
     },
     {
       "entityKey": "Claude Sonnet 5.5 (xHigh)",
@@ -46,40 +46,40 @@
       "name": "GPT-6 Astra (Max)",
       "organization": "openai",
       "rank": 6,
-      "score": 1765,
-      "scoreDisplay": "1765"
+      "score": 1766,
+      "scoreDisplay": "1766"
     },
     {
       "entityKey": "Gemini 4 Carbon (High)",
       "name": "Gemini 4 Carbon (High)",
       "organization": "google",
       "rank": 7,
-      "score": 1759,
-      "scoreDisplay": "1759"
+      "score": 1758,
+      "scoreDisplay": "1758"
     },
     {
       "entityKey": "Gemini 4 Neon (xHigh)",
       "name": "Gemini 4 Neon (xHigh)",
       "organization": "google",
       "rank": 8,
-      "score": 1757,
-      "scoreDisplay": "1757"
+      "score": 1758,
+      "scoreDisplay": "1758"
     },
     {
       "entityKey": "GPT-6.2 Sol (Max)",
       "name": "GPT-6.2 Sol (Max)",
       "organization": "openai",
       "rank": 9,
-      "score": 1754,
-      "scoreDisplay": "1754"
+      "score": 1755,
+      "scoreDisplay": "1755"
     },
     {
       "entityKey": "GPT-6.1 Sol (Max)",
       "name": "GPT-6.1 Sol (Max)",
       "organization": "openai",
       "rank": 10,
-      "score": 1749,
-      "scoreDisplay": "1749"
+      "score": 1750,
+      "scoreDisplay": "1750"
     }
   ]
 }
