@@ -1,37 +1,37 @@
 {
-  "savedAt": "2026-12-18T21:17:51.240Z",
+  "savedAt": "2026-12-19T21:17:48.837Z",
   "entries": [
     {
       "entityKey": "GPT-6.3 Astra (Max)",
       "name": "GPT-6.3 Astra (Max)",
       "organization": "openai",
       "rank": 1,
-      "score": 1949,
-      "scoreDisplay": "1949"
+      "score": 1942,
+      "scoreDisplay": "1942"
     },
     {
       "entityKey": "Claude Opus 5.5 (Max)",
       "name": "Claude Opus 5.5 (Max)",
       "organization": "anthropic",
       "rank": 2,
-      "score": 1818,
-      "scoreDisplay": "1818"
+      "score": 1819,
+      "scoreDisplay": "1819"
     },
     {
       "entityKey": "Claude Fable 5.2 (xHigh)",
       "name": "Claude Fable 5.2 (xHigh)",
       "organization": "anthropic",
       "rank": 3,
-      "score": 1817,
-      "scoreDisplay": "1817"
+      "score": 1818,
+      "scoreDisplay": "1818"
     },
     {
       "entityKey": "GPT-6.2 Astra (Max)",
       "name": "GPT-6.2 Astra (Max)",
       "organization": "openai",
       "rank": 4,
-      "score": 1776,
-      "scoreDisplay": "1776"
+      "score": 1777,
+      "scoreDisplay": "1777"
     },
     {
       "entityKey": "Claude Sonnet 5.5 (xHigh)",
@@ -50,36 +50,36 @@
       "scoreDisplay": "1766"
     },
     {
-      "entityKey": "Gemini 4 Carbon (High)",
-      "name": "Gemini 4 Carbon (High)",
-      "organization": "google",
-      "rank": 7,
-      "score": 1758,
-      "scoreDisplay": "1758"
-    },
-    {
       "entityKey": "Gemini 4 Neon (xHigh)",
       "name": "Gemini 4 Neon (xHigh)",
       "organization": "google",
-      "rank": 8,
-      "score": 1758,
-      "scoreDisplay": "1758"
+      "rank": 7,
+      "score": 1759,
+      "scoreDisplay": "1759"
     },
     {
-      "entityKey": "GPT-6.2 Sol (Max)",
-      "name": "GPT-6.2 Sol (Max)",
-      "organization": "openai",
+      "entityKey": "Gemini 4 Carbon (High)",
+      "name": "Gemini 4 Carbon (High)",
+      "organization": "google",
+      "rank": 8,
+      "score": 1757,
+      "scoreDisplay": "1757"
+    },
+    {
+      "entityKey": "Gemini Helium (xHigh)",
+      "name": "Gemini Helium (xHigh)",
+      "organization": "google",
       "rank": 9,
       "score": 1755,
       "scoreDisplay": "1755"
     },
     {
-      "entityKey": "GPT-6.1 Sol (Max)",
-      "name": "GPT-6.1 Sol (Max)",
+      "entityKey": "GPT-6.2 Sol (Max)",
+      "name": "GPT-6.2 Sol (Max)",
       "organization": "openai",
       "rank": 10,
-      "score": 1750,
-      "scoreDisplay": "1750"
+      "score": 1755,
+      "scoreDisplay": "1755"
     }
   ]
 }

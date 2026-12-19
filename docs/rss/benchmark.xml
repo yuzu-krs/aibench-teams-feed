@@ -6,26 +6,26 @@
     <description>Arena Coding / LiveBench のデイリーランキング (Teams配信)</description>
     <language>ja</language>
     <generator>aibench-teams-feed</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 21:17:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:17:48 GMT</lastBuildDate>
     <item>
-      <title>📊 Benchmark Daily — 2026/12/19</title>
+      <title>📊 Benchmark Daily — 2026/12/20</title>
       <link>https://yuzu-krs.github.io/aibench-teams-feed</link>
-      <guid isPermaLink="false">urn:aibench:benchmark:2026-12-19</guid>
-      <pubDate>Fri, 18 Dec 2026 21:17:51 GMT</pubDate>
-      <description>📅 2026/12/19
-🕒 取得: 2026/12/19 06:17 JST
+      <guid isPermaLink="false">urn:aibench:benchmark:2026-12-20</guid>
+      <pubDate>Sat, 19 Dec 2026 21:17:48 GMT</pubDate>
+      <description>📅 2026/12/20
+🕒 取得: 2026/12/20 06:17 JST
 
 💻 LMArena Coding
-🥇 1. GPT-6.3 Astra (Max) · 1949 · $8/$40 ➖
-🥈 2. Claude Opus 5.5 (Max) · 1818 · $4/$20 ➖
-🥉 3. Claude Fable 5.2 (xHigh) · 1817 · $8/$40 ➖
-4. GPT-6.2 Astra (Max) · 1776 · $8/$40 ➖
+🥇 1. GPT-6.3 Astra (Max) · 1942 · $8/$40 ➖
+🥈 2. Claude Opus 5.5 (Max) · 1819 · $4/$20 ➖
+🥉 3. Claude Fable 5.2 (xHigh) · 1818 · $8/$40 ➖
+4. GPT-6.2 Astra (Max) · 1777 · $8/$40 ➖
 5. Claude Sonnet 5.5 (xHigh) · 1771 · $2/$10 ➖
 6. GPT-6 Astra (Max) · 1766 · $10/$50 ➖
-7. Gemini 4 Carbon (High) · 1758 · $4/$20 ➖
-8. Gemini 4 Neon (xHigh) · 1758 · $3/$15 ➖
-9. GPT-6.2 Sol (Max) · 1755 · $2/$10 ➖
-10. GPT-6.1 Sol (Max) · 1750 · $2/$10 ➖
+7. Gemini 4 Neon (xHigh) · 1759 · $3/$15 ⬆️ +1
+8. Gemini 4 Carbon (High) · 1757 · $4/$20 ⬇️ -1
+9. Gemini Helium (xHigh) · 1755 · $1.5/$7.5 🆕 NEW
+10. GPT-6.2 Sol (Max) · 1755 · $2/$10 ⬇️ -1
 
 🧪 LiveBench
 ⚠️ LiveBench: unavailable
