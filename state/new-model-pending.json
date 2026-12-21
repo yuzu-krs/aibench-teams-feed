@@ -1,3 +1,20 @@
 {
-  "items": []
+  "items": [
+    {
+      "guid": "urn:aibench:new-model:anthropic:claude-opus-5.6",
+      "title": "🚀 New Model: claude-opus-5.6 · Anthropic",
+      "link": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6",
+      "pubDate": "Mon, 21 Dec 2026 20:18:15 GMT",
+      "description": "🏢 Anthropic\n🧠 claude-opus-5.6\n📝 We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic mana…\n💰 $4/$20 · 1M\n🕒 2026/12/22 05:18 JST",
+      "createdAt": "2026-12-21T20:18:15.753Z"
+    },
+    {
+      "guid": "urn:aibench:new-model:anthropic:claude-sonnet-5.6",
+      "title": "🚀 New Model: claude-sonnet-5.6 · Anthropic",
+      "link": "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-5-6",
+      "pubDate": "Mon, 21 Dec 2026 20:18:15 GMT",
+      "description": "🏢 Anthropic\n🧠 claude-sonnet-5.6\n📝 We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads. It costs $2 USD per MTok of input and $10 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthr…\n💰 $2/$10 · 1M\n🕒 2026/12/22 05:18 JST",
+      "createdAt": "2026-12-21T20:18:15.753Z"
+    }
+  ]
 }
