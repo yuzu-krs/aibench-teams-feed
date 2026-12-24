@@ -1,19 +1,27 @@
 {
-  "savedAt": "2026-12-23T21:17:54.169Z",
+  "savedAt": "2026-12-24T21:17:52.631Z",
   "entries": [
     {
       "entityKey": "GPT-6.3 Astra (Max)",
       "name": "GPT-6.3 Astra (Max)",
       "organization": "openai",
       "rank": 1,
-      "score": 1939,
-      "scoreDisplay": "1939"
+      "score": 1938,
+      "scoreDisplay": "1938"
+    },
+    {
+      "entityKey": "Claude Opus 5.6 (High)",
+      "name": "Claude Opus 5.6 (High)",
+      "organization": "anthropic",
+      "rank": 2,
+      "score": 1853,
+      "scoreDisplay": "1853"
     },
     {
       "entityKey": "Claude Opus 5.5 (Max)",
       "name": "Claude Opus 5.5 (Max)",
       "organization": "anthropic",
-      "rank": 2,
+      "rank": 3,
       "score": 1820,
       "scoreDisplay": "1820"
     },
@@ -21,31 +29,31 @@
       "entityKey": "Claude Fable 5.2 (xHigh)",
       "name": "Claude Fable 5.2 (xHigh)",
       "organization": "anthropic",
-      "rank": 3,
-      "score": 1817,
-      "scoreDisplay": "1817"
-    },
-    {
-      "entityKey": "GPT-6.2 Astra (Max)",
-      "name": "GPT-6.2 Astra (Max)",
-      "organization": "openai",
       "rank": 4,
-      "score": 1780,
-      "scoreDisplay": "1780"
+      "score": 1815,
+      "scoreDisplay": "1815"
     },
     {
       "entityKey": "Kimi K3.2 Flash (Max)",
       "name": "Kimi K3.2 Flash (Max)",
       "organization": "moonshot",
       "rank": 5,
-      "score": 1776,
-      "scoreDisplay": "1776"
+      "score": 1780,
+      "scoreDisplay": "1780"
+    },
+    {
+      "entityKey": "GPT-6.2 Astra (Max)",
+      "name": "GPT-6.2 Astra (Max)",
+      "organization": "openai",
+      "rank": 6,
+      "score": 1779,
+      "scoreDisplay": "1779"
     },
     {
       "entityKey": "Claude Sonnet 5.5 (xHigh)",
       "name": "Claude Sonnet 5.5 (xHigh)",
       "organization": "anthropic",
-      "rank": 6,
+      "rank": 7,
       "score": 1771,
       "scoreDisplay": "1771"
     },
@@ -53,7 +61,7 @@
       "entityKey": "GPT-6 Astra (Max)",
       "name": "GPT-6 Astra (Max)",
       "organization": "openai",
-      "rank": 7,
+      "rank": 8,
       "score": 1766,
       "scoreDisplay": "1766"
     },
@@ -61,25 +69,17 @@
       "entityKey": "Gemini 4 Neon (xHigh)",
       "name": "Gemini 4 Neon (xHigh)",
       "organization": "google",
-      "rank": 8,
-      "score": 1761,
-      "scoreDisplay": "1761"
+      "rank": 9,
+      "score": 1762,
+      "scoreDisplay": "1762"
     },
     {
       "entityKey": "Gemini 4 Carbon (High)",
       "name": "Gemini 4 Carbon (High)",
       "organization": "google",
-      "rank": 9,
-      "score": 1759,
-      "scoreDisplay": "1759"
-    },
-    {
-      "entityKey": "Gemini Helium (xHigh)",
-      "name": "Gemini Helium (xHigh)",
-      "organization": "google",
       "rank": 10,
-      "score": 1756,
-      "scoreDisplay": "1756"
+      "score": 1758,
+      "scoreDisplay": "1758"
     }
   ]
 }
