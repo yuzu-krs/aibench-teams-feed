@@ -1,12 +1,12 @@
 {
   "items": [
     {
-      "guid": "urn:aibench:benchmark:2026-12-25",
-      "title": "📊 Benchmark Daily — 2026/12/25",
+      "guid": "urn:aibench:benchmark:2026-12-26",
+      "title": "📊 Benchmark Daily — 2026/12/26",
       "link": "https://yuzu-krs.github.io/aibench-teams-feed",
-      "pubDate": "Thu, 24 Dec 2026 21:17:52 GMT",
-      "description": "📅 2026/12/25\n🕒 取得: 2026/12/25 06:17 JST\n\n💻 LMArena Coding\n🥇 1. GPT-6.3 Astra (Max) · 1938 · $8/$40 ➖\n🥈 2. Claude Opus 5.6 (High) · 1853 · $4/$20 🆕 NEW\n🥉 3. Claude Opus 5.5 (Max) · 1820 · $4/$20 ⬇️ -1\n4. Claude Fable 5.2 (xHigh) · 1815 · $8/$40 ⬇️ -1\n5. Kimi K3.2 Flash (Max) · 1780 ➖\n6. GPT-6.2 Astra (Max) · 1779 · $8/$40 ⬇️ -2\n7. Claude Sonnet 5.5 (xHigh) · 1771 · $2/$10 ⬇️ -1\n8. GPT-6 Astra (Max) · 1766 · $10/$50 ⬇️ -1\n9. Gemini 4 Neon (xHigh) · 1762 · $3/$15 ⬇️ -1\n10. Gemini 4 Carbon (High) · 1758 · $4/$20 ⬇️ -1\n\n🧪 LiveBench\n⚠️ LiveBench: unavailable\n\n⬆️ 上昇 · ⬇️ 下降 · ➖ 変動なし\n💰 入力/出力 $/1Mトークン\n📊 出典: Arena lmarena-ai/leaderboard-dataset (CC BY 4.0, RSS用に再フォーマット) · LiveBench (Apache 2.0) · 価格: openrouter.ai",
-      "createdAt": "2026-12-24T21:17:52.631Z"
+      "pubDate": "Fri, 25 Dec 2026 21:17:49 GMT",
+      "description": "📅 2026/12/26\n🕒 取得: 2026/12/26 06:17 JST\n\n💻 LMArena Coding\n🥇 1. GPT-6.3 Astra (Max) · 1938 · $8/$40 ➖\n🥈 2. Claude Opus 5.6 (High) · 1853 · $4/$20 ➖\n🥉 3. Claude Opus 5.5 (Max) · 1820 · $4/$20 ➖\n4. Claude Fable 5.2 (xHigh) · 1815 · $8/$40 ➖\n5. Kimi K3.2 Flash (Max) · 1780 · $0.3/$1.2 ➖\n6. GPT-6.2 Astra (Max) · 1779 · $8/$40 ➖\n7. Claude Sonnet 5.5 (xHigh) · 1771 · $2/$10 ➖\n8. GPT-6 Astra (Max) · 1766 · $10/$50 ➖\n9. Gemini 4 Neon (xHigh) · 1762 · $3/$15 ➖\n10. Gemini 4 Carbon (High) · 1758 · $4/$20 ➖\n\n🧪 LiveBench\n⚠️ LiveBench: unavailable\n\n⬆️ 上昇 · ⬇️ 下降 · ➖ 変動なし\n💰 入力/出力 $/1Mトークン\n📊 出典: Arena lmarena-ai/leaderboard-dataset (CC BY 4.0, RSS用に再フォーマット) · LiveBench (Apache 2.0) · 価格: openrouter.ai",
+      "createdAt": "2026-12-25T21:17:49.817Z"
     }
   ]
 }
