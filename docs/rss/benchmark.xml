@@ -6,26 +6,26 @@
     <description>Arena Coding / LiveBench のデイリーランキング (Teams配信)</description>
     <language>ja</language>
     <generator>aibench-teams-feed</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 21:17:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:17:47 GMT</lastBuildDate>
     <item>
-      <title>📊 Benchmark Daily — 2026/12/29</title>
+      <title>📊 Benchmark Daily — 2026/12/30</title>
       <link>https://yuzu-krs.github.io/aibench-teams-feed</link>
-      <guid isPermaLink="false">urn:aibench:benchmark:2026-12-29</guid>
-      <pubDate>Mon, 28 Dec 2026 21:17:46 GMT</pubDate>
-      <description>📅 2026/12/29
-🕒 取得: 2026/12/29 06:17 JST
+      <guid isPermaLink="false">urn:aibench:benchmark:2026-12-30</guid>
+      <pubDate>Tue, 29 Dec 2026 21:17:47 GMT</pubDate>
+      <description>📅 2026/12/30
+🕒 取得: 2026/12/30 06:17 JST
 
 💻 LMArena Coding
-🥇 1. GPT-6.3 Astra (Max) · 1938 · $8/$40 ➖
-🥈 2. Claude Opus 5.6 (High) · 1853 · $4/$20 ➖
-🥉 3. Claude Opus 5.5 (Max) · 1820 · $4/$20 ➖
-4. Claude Fable 5.2 (xHigh) · 1815 · $8/$40 ➖
-5. Kimi K3.2 Flash (Max) · 1780 · $0.3/$1.2 ➖
-6. GPT-6.2 Astra (Max) · 1779 · $8/$40 ➖
-7. Claude Sonnet 5.5 (xHigh) · 1771 · $2/$10 ➖
+🥇 1. GPT-6.3 Astra (Max) · 1936 · $8/$40 ➖
+🥈 2. Claude Opus 5.6 (High) · 1861 · $4/$20 ➖
+🥉 3. Claude Opus 5.5 (Max) · 1821 · $4/$20 ➖
+4. Claude Fable 5.2 (xHigh) · 1816 · $8/$40 ➖
+5. GPT-6.2 Astra (Max) · 1778 · $8/$40 ⬆️ +1
+6. Kimi K3.2 Flash (Max) · 1773 · $0.3/$1.2 ⬇️ -1
+7. Claude Sonnet 5.5 (xHigh) · 1770 · $2/$10 ➖
 8. GPT-6 Astra (Max) · 1766 · $10/$50 ➖
-9. Gemini 4 Neon (xHigh) · 1762 · $3/$15 ➖
-10. Gemini 4 Carbon (High) · 1758 · $4/$20 ➖
+9. Gemini 4 Neon (xHigh) · 1761 · $3/$15 ➖
+10. Gemini 4 Carbon (High) · 1759 · $4/$20 ➖
 
 🧪 LiveBench
 ⚠️ LiveBench: unavailable
